@@ -1,8 +1,8 @@
 {
- "code": 25,
- "version": "1.24",
- "file": "Nibblebook-1.24.apk",
- "size": 94732942,
- "sha256": "b531baaa4ced8ea9c1f825017e865f370906f06d00ffa23d9c044b6a271698fb",
- "notes": "Ready for your friends: a short welcome, joining with a code takes you right into the chat, and there's a feedback button in Settings."
+ "code": 26,
+ "version": "1.25",
+ "file": "Nibblebook-1.25.apk",
+ "size": 95552835,
+ "sha256": "223d0b3200b98b1e3ba797c0450828734a9fb43f1e275e92db0dff4e701aecd6",
+ "notes": "A clean white look. Bites crunch and drinks slurp, with buttons in Settings to try the sounds."
 }
