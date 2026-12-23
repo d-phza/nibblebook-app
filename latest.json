@@ -1,8 +1,8 @@
 {
- "code": 19,
- "version": "1.18",
- "file": "Nibblebook-1.18.apk",
- "size": 94724615,
- "sha256": "349332f69b4305752425b99b789ad0e89ed36fa2a1fe2ecac2bfbabee8dd71b1",
- "notes": "Share food with real friends. Go to Friends and tap “I have a code” to join."
+ "code": 20,
+ "version": "1.19",
+ "file": "Nibblebook-1.19.apk",
+ "size": 94728711,
+ "sha256": "678bc3d20fcc1e10a7fdbeb914a215be2b4e009336f7a10550e944c11d8b8644",
+ "notes": "Home is a prettier house now, and tapping a room opens a big table with everyone's food."
 }
