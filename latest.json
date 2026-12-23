@@ -1,8 +1,8 @@
 {
- "code": 21,
- "version": "1.20",
- "file": "Nibblebook-1.20.apk",
- "size": 94728711,
- "sha256": "26d3086b8bd309727d0aa93cd9da6deab516eb73a41d0abe427c6bd1eded8c31",
- "notes": "Knock on a friend's empty plate to ask what they're having."
+ "code": 22,
+ "version": "1.21",
+ "file": "Nibblebook-1.21.apk",
+ "size": 94736903,
+ "sha256": "a524de09a53006f90981c032595cc9e796f8b3fa50a2cae69acab910736b1587",
+ "notes": "One chat for each table, with the food right in it: bite, comment, add an emoji. See or ask where it's from, keep favourites, and hear the nom nom nom."
 }
