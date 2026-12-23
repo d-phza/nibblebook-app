@@ -1,8 +1,8 @@
 {
- "code": 10,
- "version": "1.9",
- "file": "Nibblebook-1.9.apk",
- "size": 94276498,
- "sha256": "93123c32ee89df86cbd0e4187477df4991c825c1213f1ab7c6b46737be3e3a6e",
- "notes": "New food map: pin where you ate and see your stickers there."
+ "code": 11,
+ "version": "1.10",
+ "file": "Nibblebook-1.10.apk",
+ "size": 94280658,
+ "sha256": "6d465496309d28d87be19f3b20f95c33e354c6d9812897369f39265124d9099c",
+ "notes": "Take a bite of Momo's food, and Momo bites yours back."
 }
