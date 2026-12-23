@@ -1,8 +1,8 @@
 {
- "code": 23,
- "version": "1.22",
- "file": "Nibblebook-1.22.apk",
- "size": 94724615,
- "sha256": "1c632f7898375e22a029ab071f2c5ba5fe9e936192051986a1944f0a37369922",
- "notes": "Much simpler: one food at a time on Home, your own food on Me, and chats at the top. Buttons press down and give a soft tap."
+ "code": 24,
+ "version": "1.23",
+ "file": "Nibblebook-1.23.apk",
+ "size": 94728711,
+ "sha256": "564e322bdf83c55fe7805438ed4e644f5425348cdc5a61c8deaaf064e1b3dfc8",
+ "notes": "Home scrolls down now, with your friends' newest food on top. Double-tap food to bite it. New Activity and Map buttons, and a louder nom nom."
 }
