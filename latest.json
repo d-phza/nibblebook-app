@@ -1,8 +1,8 @@
 {
- "code": 14,
- "version": "1.13",
- "file": "Nibblebook-1.13.apk",
- "size": 94453317,
- "sha256": "462e0ea133f52dbf7d0f128f3abeda334bed53e21db5fc17dd57ccfbccbec1be",
- "notes": "Whiter and brighter with apricot plates, and a new bar at the bottom for Friends, Map and Recap."
+ "code": 15,
+ "version": "1.14",
+ "file": "Nibblebook-1.14.apk",
+ "size": 94695742,
+ "sha256": "da60dd01a19ab2b832f026a2481f94471294697b55a6a1c27e92d540420094a7",
+ "notes": "Friends is now a feed, Home has today's table, and the map opens where you are."
 }
