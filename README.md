@@ -2,6 +2,6 @@
 
 Take a photo of your food, turn it into a sticker and keep it on a calendar. For Android 10 or newer.
 
-**[Download Nibblebook 1.21](https://github.com/d-phza/nibblebook-app/raw/main/Nibblebook-1.21.apk)**
+**[Download Nibblebook 1.22](https://github.com/d-phza/nibblebook-app/raw/main/Nibblebook-1.22.apk)**
 
 After that, new versions show up inside the app.

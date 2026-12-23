@@ -1,8 +1,8 @@
 {
- "code": 22,
- "version": "1.21",
- "file": "Nibblebook-1.21.apk",
- "size": 94736903,
- "sha256": "a524de09a53006f90981c032595cc9e796f8b3fa50a2cae69acab910736b1587",
- "notes": "One chat for each table, with the food right in it: bite, comment, add an emoji. See or ask where it's from, keep favourites, and hear the nom nom nom."
+ "code": 23,
+ "version": "1.22",
+ "file": "Nibblebook-1.22.apk",
+ "size": 94724615,
+ "sha256": "1c632f7898375e22a029ab071f2c5ba5fe9e936192051986a1944f0a37369922",
+ "notes": "Much simpler: one food at a time on Home, your own food on Me, and chats at the top. Buttons press down and give a soft tap."
 }
