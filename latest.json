@@ -1,8 +1,8 @@
 {
- "code": 20,
- "version": "1.19",
- "file": "Nibblebook-1.19.apk",
+ "code": 21,
+ "version": "1.20",
+ "file": "Nibblebook-1.20.apk",
  "size": 94728711,
- "sha256": "678bc3d20fcc1e10a7fdbeb914a215be2b4e009336f7a10550e944c11d8b8644",
- "notes": "Home is a prettier house now, and tapping a room opens a big table with everyone's food."
+ "sha256": "26d3086b8bd309727d0aa93cd9da6deab516eb73a41d0abe427c6bd1eded8c31",
+ "notes": "Knock on a friend's empty plate to ask what they're having."
 }
