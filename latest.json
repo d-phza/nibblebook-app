@@ -1,8 +1,8 @@
 {
- "code": 15,
- "version": "1.14",
- "file": "Nibblebook-1.14.apk",
- "size": 94695742,
- "sha256": "da60dd01a19ab2b832f026a2481f94471294697b55a6a1c27e92d540420094a7",
- "notes": "Friends is now a feed, Home has today's table, and the map opens where you are."
+ "code": 16,
+ "version": "1.15",
+ "file": "Nibblebook-1.15.apk",
+ "size": 94703934,
+ "sha256": "2c94e361e71b6e3b034d39ed015cdca9240ab85087d749889f8e1cf82af4bb86",
+ "notes": "Friends have groups, stories, reactions and replies you can type."
 }
