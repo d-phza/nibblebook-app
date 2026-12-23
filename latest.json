@@ -1,8 +1,8 @@
 {
- "code": 9,
- "version": "1.8",
- "file": "Nibblebook-1.8.apk",
- "size": 93842024,
- "sha256": "41dfb76dab90786f6e8f720cc7c43e7d72e0b210561597970b9b66d875f9b4a1",
- "notes": "Try friends with Momo, a pretend friend. You choose what Momo sees."
+ "code": 10,
+ "version": "1.9",
+ "file": "Nibblebook-1.9.apk",
+ "size": 94276498,
+ "sha256": "93123c32ee89df86cbd0e4187477df4991c825c1213f1ab7c6b46737be3e3a6e",
+ "notes": "New food map: pin where you ate and see your stickers there."
 }
