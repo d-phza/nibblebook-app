@@ -1,8 +1,8 @@
 {
- "code": 24,
- "version": "1.23",
- "file": "Nibblebook-1.23.apk",
- "size": 94728711,
- "sha256": "564e322bdf83c55fe7805438ed4e644f5425348cdc5a61c8deaaf064e1b3dfc8",
- "notes": "Home scrolls down now, with your friends' newest food on top. Double-tap food to bite it. New Activity and Map buttons, and a louder nom nom."
+ "code": 25,
+ "version": "1.24",
+ "file": "Nibblebook-1.24.apk",
+ "size": 94732942,
+ "sha256": "b531baaa4ced8ea9c1f825017e865f370906f06d00ffa23d9c044b6a271698fb",
+ "notes": "Ready for your friends: a short welcome, joining with a code takes you right into the chat, and there's a feedback button in Settings."
 }
